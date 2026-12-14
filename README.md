@@ -1,6 +1,6 @@
 # Ticketing
 
-[![CI](https://github.com/QDCore/ticketing/actions/workflows/ci.yml/badge.svg)](https://github.com/QDCore/ticketing/actions/workflows/ci.yml)
+[![CI](https://github.com/DevSungGyunMoon/ticketing/actions/workflows/ci.yml/badge.svg)](https://github.com/DevSungGyunMoon/ticketing/actions/workflows/ci.yml)
 
 공연 예매 백엔드 서비스. **한정된 좌석에 요청이 몰릴 때 어떻게 정합성을 지킬 것인가**를 주제로 만들었습니다.
 
